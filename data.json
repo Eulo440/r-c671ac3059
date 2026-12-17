@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:55:52Z",
+  "updated_at": "2026-12-17T15:55:34Z",
   "days": [
     {
       "date": "2026-11-30",
@@ -120,12 +120,12 @@
     },
     {
       "date": "2026-12-17",
-      "sent": 17,
-      "touch1": 14,
-      "followups": 3,
+      "sent": 33,
+      "touch1": 24,
+      "followups": 9,
       "replies": 0,
       "positive_replies": 0,
-      "bounces": 0,
+      "bounces": 1,
       "opt_outs": 0,
       "meetings": 0,
       "signups": 0,
